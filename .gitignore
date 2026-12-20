@@ -6,6 +6,7 @@ coverage/
 .omega/
 .nightpatch/
 target-workspace/
+demo/
 *.log
 !runs/*.log
 !runs/*.jsonl

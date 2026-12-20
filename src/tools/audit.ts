@@ -247,16 +247,18 @@ export function parseNpmOutdatedJson(rawJson: string): VulnerabilityTask[] {
     const latestMajor = info.latest.split(".")[0];
     const isMajorUpgrade = currentMajor !== latestMajor;
 
+    const resolvedTarget =
+      info.wanted && info.wanted !== info.current ? info.wanted : info.latest;
     tasks.push({
       id: `dep-${pkg.replace(/[^a-zA-Z0-9_-]/g, "-")}`,
       kind: "dependency_outdated",
       severity: isMajorUpgrade ? "LOW" : "MEDIUM",
-      title: `Upgrade ${pkg} from ${info.current} to ${info.wanted ?? info.latest}`,
+      title: `Upgrade ${pkg} from ${info.current} to ${resolvedTarget}`,
       description: `Outdated dependency ${pkg}: current=${info.current}, wanted=${info.wanted ?? "n/a"}, latest=${info.latest}.`,
       target: pkg,
       referenceId: `outdated-${pkg}`,
       currentVersion: info.current,
-      targetVersion: info.wanted && info.wanted !== info.current ? info.wanted : info.latest,
+      targetVersion: resolvedTarget,
       isMajorUpgrade,
       status: "QUEUED",
       attempts: [],
