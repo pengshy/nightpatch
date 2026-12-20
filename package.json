@@ -1,0 +1,35 @@
+{
+  "name": "nightpatch",
+  "version": "0.1.0",
+  "description": "Autonomous overnight vulnerability remediation and dependency upgrade crew powered by Omega, Tirion, and SonarQube.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "nightshift": "tsx src/cli.ts run",
+    "doctor": "tsx src/cli.ts doctor",
+    "scan": "tsx src/cli.ts scan",
+    "status": "tsx src/cli.ts status",
+    "report": "tsx src/cli.ts report",
+    "verify-plug": "tsx src/cli.ts verify-plug"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@sonar/scan": "^4.3.0",
+    "@types/node": "^22.14.0",
+    "@vitest/coverage-v8": "^3.1.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.omega/
+.nightpatch/
+target-workspace/
+*.log
+!runs/*.log
+!runs/*.jsonl
+!runs/*.md
+!runs/*.json
+.DS_Store
+Thumbs.db
