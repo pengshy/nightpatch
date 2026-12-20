@@ -139,6 +139,14 @@ function resolveSonarScannerScript(): string | undefined {
   return fs.existsSync(candidate) ? candidate : undefined;
 }
 
+export function stripTrailingSlashes(url: string): string {
+  let end = url.length;
+  while (end > 0 && url[end - 1] === "/") {
+    end -= 1;
+  }
+  return url.slice(0, end);
+}
+
 export class SonarQubeClient {
   private readonly hostUrl: string;
   private readonly token?: string;
@@ -151,7 +159,7 @@ export class SonarQubeClient {
     organization?: string;
     fetchImpl?: typeof fetch;
   }) {
-    this.hostUrl = options.hostUrl.replace(/\/+$/, "");
+    this.hostUrl = stripTrailingSlashes(options.hostUrl);
     this.token = options.token;
     this.organization = options.organization;
     this.fetchImpl = options.fetchImpl ?? fetch;

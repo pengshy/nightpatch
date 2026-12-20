@@ -18,10 +18,12 @@ export interface TirionInvokeOptions {
  * contain only [a-zA-Z0-9._-], max 128 chars, and NOT start with "sess_".
  */
 export function buildTirionSessionId(taskId: string): string {
-  const slug = taskId
-    .replace(/[^a-zA-Z0-9._-]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 96);
+  const collapsed = taskId.replace(/[^a-zA-Z0-9._-]+/g, "-");
+  let start = 0;
+  let end = collapsed.length;
+  while (start < end && collapsed[start] === "-") start += 1;
+  while (end > start && collapsed[end - 1] === "-") end -= 1;
+  const slug = collapsed.slice(start, end).slice(0, 96);
   return `nightpatch-${slug || "task"}`;
 }
 

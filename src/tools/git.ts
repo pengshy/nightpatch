@@ -3,11 +3,12 @@ import path from "node:path";
 import { runProcess } from "./exec.js";
 
 export function sanitizeBranchSegment(raw: string): string {
-  return raw
-    .toLowerCase()
-    .replace(/[^a-z0-9._-]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 48);
+  const collapsed = raw.toLowerCase().replace(/[^a-z0-9._-]+/g, "-");
+  let start = 0;
+  let end = collapsed.length;
+  while (start < end && collapsed[start] === "-") start += 1;
+  while (end > start && collapsed[end - 1] === "-") end -= 1;
+  return collapsed.slice(start, end).slice(0, 48);
 }
 
 export class GitWorkspace {

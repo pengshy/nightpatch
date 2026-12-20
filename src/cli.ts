@@ -11,7 +11,7 @@ import {
 import { writeMorningReportFiles } from "./report/morning-report.js";
 import { resolveTirionBinary } from "./tools/tirion.js";
 import { runProcess } from "./tools/exec.js";
-import { SonarQubeClient } from "./tools/sonarqube.js";
+import { SonarQubeClient, stripTrailingSlashes } from "./tools/sonarqube.js";
 
 interface CliFlags {
   command: string;
@@ -100,7 +100,7 @@ async function main(): Promise<void> {
         Authorization: `Bearer ${config.sonarToken}`,
       };
       try {
-        const base = config.sonarHostUrl.replace(/\/+$/, "");
+        const base = stripTrailingSlashes(config.sonarHostUrl);
         const orgRes = await fetch(`${base}/api/organizations/search?member=true`, {
           headers,
         });

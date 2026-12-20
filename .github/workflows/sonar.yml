@@ -1,4 +1,4 @@
-name: CI & SonarQube Cloud
+name: CI Build & Tests
 
 on:
   push:
@@ -7,27 +7,22 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
 
+permissions:
+  contents: read
+
 jobs:
-  build-test-sonar:
-    name: Build, Test & SonarQube Quality Gate
+  build-and-test:
+    name: Typecheck, Build & Test Coverage
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@39370e3970a6d050c480ffad7ff0ed4d3fdee5af # v4.1.0
         with:
           node-version: "22.18.0"
           cache: "npm"
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run typecheck
       - run: npm run build
       - run: npm run test:coverage
-
-      - name: SonarQube Cloud Scan
-        if: ${{ secrets.SONAR_TOKEN != '' }}
-        uses: SonarSource/sonarqube-scan-action@v5
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
