@@ -649,24 +649,36 @@ export class NightShiftEngine {
       const cycle = this.ledger.incrementCycle();
       this.logger.info("Orchestrator", `Starting patrol cycle #${cycle}`);
 
-      await this.discoverTasks();
-      const nextTask = this.ledger.pickNextRunnableTask();
+      try {
+        await this.discoverTasks();
+        const nextTask = this.ledger.pickNextRunnableTask();
 
-      if (nextTask) {
-        await this.processTask(nextTask, {
-          onStageTransition: options.onStageTransition,
-        });
-        processedInThisRun += 1;
+        if (nextTask) {
+          await this.processTask(nextTask, {
+            onStageTransition: options.onStageTransition,
+          });
+          processedInThisRun += 1;
 
-        const latestSnap = await this.captureSecuritySnapshot();
-        this.ledger.getState().latestSnapshot = latestSnap;
-        this.ledger.persist();
-        await this.generateReport();
-      } else {
-        this.logger.info(
+          const latestSnap = await this.captureSecuritySnapshot();
+          this.ledger.getState().latestSnapshot = latestSnap;
+          this.ledger.persist();
+          await this.generateReport();
+        } else {
+          this.logger.info(
+            "Orchestrator",
+            "No runnable tasks in queue during this patrol cycle; waiting for next scan.",
+          );
+        }
+      } catch (err) {
+        this.logger.error(
           "Orchestrator",
-          "No runnable tasks in queue during this patrol cycle; waiting for next scan.",
+          `Patrol cycle #${cycle} hit a transient error; isolating failure and continuing shift: ${String(err)}`,
         );
+        try {
+          await this.adapters.git.checkoutBase();
+        } catch {
+          // Best-effort workspace reset before next patrol cycle
+        }
       }
 
       if (options.once) {
