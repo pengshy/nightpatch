@@ -1,0 +1,162 @@
+2026-12-20T12:40:27.186Z [INFO] [CLI] Starting new NightPatch shift 2026-12-20T12-40-27 {"model":"deepseek:deepseek-chat","hours":6.25,"dryRun":false,"logFile":"C:\\Users\\77137\\Code\\night-shift\\runs\\night-shift-2026-12-20T12-40-27.log"}
+2026-12-20T12:40:30.565Z [INFO] [Orchestrator] Captured baseline security snapshot {"capturedAt":"2026-12-20T12:40:30.562Z","npmAudit":{"critical":0,"high":0,"moderate":0,"low":0,"total":0},"sonar":{"qualityGate":"OK","vulnerabilities":5,"securityHotspots":0,"bugs":0,"codeSmells":1}}
+2026-12-20T12:40:30.567Z [INFO] [Orchestrator] Starting patrol cycle #1
+2026-12-20T12:40:33.784Z [INFO] [Discovery] Discovery scan complete: 20 found, 20 new queued.
+2026-12-20T12:40:33.785Z [INFO] [OmegaCrew] [sonar-vuln-AaKPXppdZGT9Ryzi_bdV] Dispatching durable Triage Scout run {"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdV","model":"deepseek:deepseek-chat"}
+2026-12-20T12:40:34.835Z [INFO] [PatchAgent] [sonar-vuln-AaKPXppdZGT9Ryzi_bdV] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T12:41:32.993Z [WARN] [GitHubPR] [sonar-vuln-AaKPXppdZGT9Ryzi_bdV] Push failed for nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv; keeping verified local branch. {"error":"To https://github.com/pengshy/json-server.git\n ! [rejected]        nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv -> nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv (stale info)\nerror: failed to push some refs to 'https://github.com/pengshy/json-server.git'"}
+2026-12-20T12:41:33.527Z [INFO] [Gatekeeper] [sonar-vuln-AaKPXppdZGT9Ryzi_bdV] Task VERIFIED and committed {"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv","commitSha":"7225f26","sonarGate":"OK"}
+2026-12-20T12:41:38.532Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T12:56:38.554Z [INFO] [Orchestrator] Starting patrol cycle #2
+2026-12-20T12:56:41.887Z [INFO] [Discovery] Discovery scan complete: 20 found, 0 new queued.
+2026-12-20T12:56:41.888Z [INFO] [OmegaCrew] [sonar-vuln-AaKPXppdZGT9Ryzi_bdU] Dispatching durable Triage Scout run {"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdU","model":"deepseek:deepseek-chat"}
+2026-12-20T12:56:44.378Z [INFO] [PatchAgent] [sonar-vuln-AaKPXppdZGT9Ryzi_bdU] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T12:57:36.187Z [INFO] [GitHubPR] [sonar-vuln-AaKPXppdZGT9Ryzi_bdU] Opened Draft PR #4 {"prUrl":"https://github.com/pengshy/json-server/pull/4"}
+2026-12-20T12:57:36.719Z [INFO] [Gatekeeper] [sonar-vuln-AaKPXppdZGT9Ryzi_bdU] Task VERIFIED and committed {"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdu","commitSha":"fd60540","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/4"}
+2026-12-20T12:57:40.183Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T13:12:40.205Z [INFO] [Orchestrator] Starting patrol cycle #3
+2026-12-20T13:12:43.196Z [INFO] [Discovery] Discovery scan complete: 20 found, 0 new queued.
+2026-12-20T13:12:43.198Z [INFO] [OmegaCrew] [sonar-vuln-AaKPXppdZGT9Ryzi_bdW] Dispatching durable Triage Scout run {"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdW","model":"deepseek:deepseek-chat"}
+2026-12-20T13:12:46.003Z [INFO] [PatchAgent] [sonar-vuln-AaKPXppdZGT9Ryzi_bdW] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T13:13:51.303Z [INFO] [GitHubPR] [sonar-vuln-AaKPXppdZGT9Ryzi_bdW] Opened Draft PR #5 {"prUrl":"https://github.com/pengshy/json-server/pull/5"}
+2026-12-20T13:13:51.834Z [INFO] [Gatekeeper] [sonar-vuln-AaKPXppdZGT9Ryzi_bdW] Task VERIFIED and committed {"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdw","commitSha":"4be0cd5","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/5"}
+2026-12-20T13:13:56.114Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T13:28:56.142Z [INFO] [Orchestrator] Starting patrol cycle #4
+2026-12-20T13:28:59.154Z [INFO] [Discovery] Discovery scan complete: 20 found, 0 new queued.
+2026-12-20T13:28:59.157Z [INFO] [OmegaCrew] [sonar-vuln-AaKPXpqsZGT9Ryzi_bdX] Dispatching durable Triage Scout run {"runKey":"triage:sonar-vuln-AaKPXpqsZGT9Ryzi_bdX","model":"deepseek:deepseek-chat"}
+2026-12-20T13:29:01.823Z [INFO] [PatchAgent] [sonar-vuln-AaKPXpqsZGT9Ryzi_bdX] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T13:31:07.089Z [INFO] [GitHubPR] [sonar-vuln-AaKPXpqsZGT9Ryzi_bdX] Opened Draft PR #6 {"prUrl":"https://github.com/pengshy/json-server/pull/6"}
+2026-12-20T13:31:07.644Z [INFO] [Gatekeeper] [sonar-vuln-AaKPXpqsZGT9Ryzi_bdX] Task VERIFIED and committed {"branchName":"nightpatch/sonar-vuln-aakpxpqszgt9ryzi_bdx","commitSha":"37bdf0c","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/6"}
+2026-12-20T13:31:13.355Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T13:46:13.372Z [INFO] [Orchestrator] Starting patrol cycle #5
+2026-12-20T13:46:16.771Z [INFO] [Discovery] Discovery scan complete: 20 found, 0 new queued.
+2026-12-20T13:46:16.772Z [INFO] [OmegaCrew] [sonar-vuln-AaKPXpqtZGT9Ryzi_bdY] Dispatching durable Triage Scout run {"runKey":"triage:sonar-vuln-AaKPXpqtZGT9Ryzi_bdY","model":"deepseek:deepseek-chat"}
+2026-12-20T13:46:20.466Z [INFO] [PatchAgent] [sonar-vuln-AaKPXpqtZGT9Ryzi_bdY] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T13:48:18.761Z [INFO] [Gatekeeper] [sonar-vuln-AaKPXpqtZGT9Ryzi_bdY] Task VERIFIED and committed {"branchName":"nightpatch/sonar-vuln-aakpxpqtzgt9ryzi_bdy","sonarGate":"OK"}
+2026-12-20T13:48:22.268Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T14:03:22.279Z [INFO] [Orchestrator] Starting patrol cycle #6
+2026-12-20T14:03:25.595Z [INFO] [Discovery] Discovery scan complete: 20 found, 0 new queued.
+2026-12-20T14:03:25.597Z [INFO] [OmegaCrew] [dep--tinyhttp-app] Dispatching durable Triage Scout run {"runKey":"triage:dep--tinyhttp-app","model":"deepseek:deepseek-chat"}
+2026-12-20T14:03:28.976Z [INFO] [PatchAgent] [dep--tinyhttp-app] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T14:05:33.349Z [INFO] [GitHubPR] [dep--tinyhttp-app] Opened Draft PR #7 {"prUrl":"https://github.com/pengshy/json-server/pull/7"}
+2026-12-20T14:05:33.951Z [INFO] [Gatekeeper] [dep--tinyhttp-app] Task VERIFIED and committed {"branchName":"nightpatch/dep--tinyhttp-app","commitSha":"f4d8ebe","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/7"}
+2026-12-20T14:05:37.458Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T14:20:37.476Z [INFO] [Orchestrator] Starting patrol cycle #7
+2026-12-20T14:20:41.201Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T14:20:41.203Z [INFO] [OmegaCrew] [dep-milliparsec] Dispatching durable Triage Scout run {"runKey":"triage:dep-milliparsec","model":"deepseek:deepseek-chat"}
+2026-12-20T14:20:44.016Z [INFO] [PatchAgent] [dep-milliparsec] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T14:22:37.578Z [INFO] [GitHubPR] [dep-milliparsec] Opened Draft PR #8 {"prUrl":"https://github.com/pengshy/json-server/pull/8"}
+2026-12-20T14:22:38.115Z [INFO] [Gatekeeper] [dep-milliparsec] Task VERIFIED and committed {"branchName":"nightpatch/dep-milliparsec","commitSha":"01dbf19","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/8"}
+2026-12-20T14:22:41.986Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T14:37:42.000Z [INFO] [Orchestrator] Starting patrol cycle #8
+2026-12-20T14:37:47.111Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T14:37:47.113Z [INFO] [OmegaCrew] [dep-dot-prop] Dispatching durable Triage Scout run {"runKey":"triage:dep-dot-prop","model":"deepseek:deepseek-chat"}
+2026-12-20T14:37:51.064Z [INFO] [PatchAgent] [dep-dot-prop] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T14:39:05.698Z [INFO] [GitHubPR] [dep-dot-prop] Opened Draft PR #9 {"prUrl":"https://github.com/pengshy/json-server/pull/9"}
+2026-12-20T14:39:06.281Z [INFO] [Gatekeeper] [dep-dot-prop] Task VERIFIED and committed {"branchName":"nightpatch/dep-dot-prop","commitSha":"871dce4","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/9"}
+2026-12-20T14:39:11.485Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T14:54:11.510Z [INFO] [Orchestrator] Starting patrol cycle #9
+2026-12-20T14:54:14.962Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T14:54:14.964Z [INFO] [OmegaCrew] [dep-eta] Dispatching durable Triage Scout run {"runKey":"triage:dep-eta","model":"deepseek:deepseek-chat"}
+2026-12-20T14:54:20.489Z [INFO] [PatchAgent] [dep-eta] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T14:55:13.373Z [INFO] [GitHubPR] [dep-eta] Opened Draft PR #10 {"prUrl":"https://github.com/pengshy/json-server/pull/10"}
+2026-12-20T14:55:13.931Z [INFO] [Gatekeeper] [dep-eta] Task VERIFIED and committed {"branchName":"nightpatch/dep-eta","commitSha":"c3df602","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/10"}
+2026-12-20T14:55:20.201Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T15:10:20.224Z [INFO] [Orchestrator] Starting patrol cycle #10
+2026-12-20T15:10:23.363Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T15:10:23.364Z [INFO] [OmegaCrew] [dep-get-port] Dispatching durable Triage Scout run {"runKey":"triage:dep-get-port","model":"deepseek:deepseek-chat"}
+2026-12-20T15:10:27.752Z [INFO] [PatchAgent] [dep-get-port] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T15:11:07.355Z [INFO] [GitHubPR] [dep-get-port] Opened Draft PR #11 {"prUrl":"https://github.com/pengshy/json-server/pull/11"}
+2026-12-20T15:11:07.879Z [INFO] [Gatekeeper] [dep-get-port] Task VERIFIED and committed {"branchName":"nightpatch/dep-get-port","commitSha":"24d1b43","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/11"}
+2026-12-20T15:11:13.145Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T15:26:13.166Z [INFO] [Orchestrator] Starting patrol cycle #11
+2026-12-20T15:26:16.558Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T15:26:16.560Z [INFO] [OmegaCrew] [dep-oxlint] Dispatching durable Triage Scout run {"runKey":"triage:dep-oxlint","model":"deepseek:deepseek-chat"}
+2026-12-20T15:26:21.979Z [INFO] [PatchAgent] [dep-oxlint] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T15:27:12.456Z [INFO] [GitHubPR] [dep-oxlint] Opened Draft PR #12 {"prUrl":"https://github.com/pengshy/json-server/pull/12"}
+2026-12-20T15:27:12.979Z [INFO] [Gatekeeper] [dep-oxlint] Task VERIFIED and committed {"branchName":"nightpatch/dep-oxlint","commitSha":"f5718d6","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/12"}
+2026-12-20T15:27:16.825Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T15:42:16.844Z [INFO] [Orchestrator] Starting patrol cycle #12
+2026-12-20T15:42:20.071Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T15:42:20.072Z [INFO] [OmegaCrew] [dep-tempy] Dispatching durable Triage Scout run {"runKey":"triage:dep-tempy","model":"deepseek:deepseek-chat"}
+2026-12-20T15:42:24.769Z [INFO] [PatchAgent] [dep-tempy] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T15:43:34.842Z [INFO] [GitHubPR] [dep-tempy] Opened Draft PR #13 {"prUrl":"https://github.com/pengshy/json-server/pull/13"}
+2026-12-20T15:43:35.399Z [INFO] [Gatekeeper] [dep-tempy] Task VERIFIED and committed {"branchName":"nightpatch/dep-tempy","commitSha":"2b103e6","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/13"}
+2026-12-20T15:43:39.082Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T15:58:39.104Z [INFO] [Orchestrator] Starting patrol cycle #13
+2026-12-20T15:58:42.594Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T15:58:42.595Z [INFO] [OmegaCrew] [dep-oxfmt] Dispatching durable Triage Scout run {"runKey":"triage:dep-oxfmt","model":"deepseek:deepseek-chat"}
+2026-12-20T15:58:45.462Z [INFO] [PatchAgent] [dep-oxfmt] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T16:00:13.879Z [INFO] [GitHubPR] [dep-oxfmt] Opened Draft PR #14 {"prUrl":"https://github.com/pengshy/json-server/pull/14"}
+2026-12-20T16:00:14.456Z [INFO] [Gatekeeper] [dep-oxfmt] Task VERIFIED and committed {"branchName":"nightpatch/dep-oxfmt","commitSha":"5da9313","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/14"}
+2026-12-20T16:00:22.643Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T16:15:22.713Z [INFO] [Orchestrator] Starting patrol cycle #14
+2026-12-20T16:15:26.270Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T16:15:26.271Z [INFO] [OmegaCrew] [dep--types-node] Dispatching durable Triage Scout run {"runKey":"triage:dep--types-node","model":"deepseek:deepseek-chat"}
+2026-12-20T16:15:29.459Z [INFO] [PatchAgent] [dep--types-node] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T16:16:31.945Z [INFO] [GitHubPR] [dep--types-node] Opened Draft PR #15 {"prUrl":"https://github.com/pengshy/json-server/pull/15"}
+2026-12-20T16:16:32.492Z [INFO] [Gatekeeper] [dep--types-node] Task VERIFIED and committed {"branchName":"nightpatch/dep--types-node","commitSha":"e722d8a","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/15"}
+2026-12-20T16:16:35.584Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T16:31:35.610Z [INFO] [Orchestrator] Starting patrol cycle #15
+2026-12-20T16:31:38.771Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T16:31:38.772Z [INFO] [OmegaCrew] [dep-chalk] Dispatching durable Triage Scout run {"runKey":"triage:dep-chalk","model":"deepseek:deepseek-chat"}
+2026-12-20T16:31:41.710Z [INFO] [PatchAgent] [dep-chalk] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T16:32:24.744Z [INFO] [GitHubPR] [dep-chalk] Opened Draft PR #16 {"prUrl":"https://github.com/pengshy/json-server/pull/16"}
+2026-12-20T16:32:25.273Z [INFO] [Gatekeeper] [dep-chalk] Task VERIFIED and committed {"branchName":"nightpatch/dep-chalk","commitSha":"cbcb71b","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/16"}
+2026-12-20T16:32:29.311Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T16:47:29.346Z [INFO] [Orchestrator] Starting patrol cycle #16
+2026-12-20T16:47:32.466Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T16:47:32.468Z [INFO] [OmegaCrew] [dep-chokidar] Dispatching durable Triage Scout run {"runKey":"triage:dep-chokidar","model":"deepseek:deepseek-chat"}
+2026-12-20T16:47:35.255Z [INFO] [PatchAgent] [dep-chokidar] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T16:48:32.742Z [INFO] [GitHubPR] [dep-chokidar] Opened Draft PR #17 {"prUrl":"https://github.com/pengshy/json-server/pull/17"}
+2026-12-20T16:48:33.284Z [INFO] [Gatekeeper] [dep-chokidar] Task VERIFIED and committed {"branchName":"nightpatch/dep-chokidar","commitSha":"08dd977","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/17"}
+2026-12-20T16:48:36.823Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T17:03:36.841Z [INFO] [Orchestrator] Starting patrol cycle #17
+2026-12-20T17:03:39.901Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T17:03:39.902Z [INFO] [OmegaCrew] [dep-concurrently] Dispatching durable Triage Scout run {"runKey":"triage:dep-concurrently","model":"deepseek:deepseek-chat"}
+2026-12-20T17:03:42.614Z [INFO] [PatchAgent] [dep-concurrently] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T17:04:28.858Z [INFO] [GitHubPR] [dep-concurrently] Opened Draft PR #18 {"prUrl":"https://github.com/pengshy/json-server/pull/18"}
+2026-12-20T17:04:29.369Z [INFO] [Gatekeeper] [dep-concurrently] Task VERIFIED and committed {"branchName":"nightpatch/dep-concurrently","commitSha":"ae4c729","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/18"}
+2026-12-20T17:04:32.246Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T17:19:32.263Z [INFO] [Orchestrator] Starting patrol cycle #18
+2026-12-20T17:19:35.396Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T17:19:35.397Z [INFO] [OmegaCrew] [dep-lowdb] Dispatching durable Triage Scout run {"runKey":"triage:dep-lowdb","model":"deepseek:deepseek-chat"}
+2026-12-20T17:19:37.842Z [INFO] [PatchAgent] [dep-lowdb] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T17:22:03.654Z [INFO] [GitHubPR] [dep-lowdb] Opened Draft PR #19 {"prUrl":"https://github.com/pengshy/json-server/pull/19"}
+2026-12-20T17:22:04.173Z [INFO] [Gatekeeper] [dep-lowdb] Task VERIFIED and committed {"branchName":"nightpatch/dep-lowdb","commitSha":"7de9930","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/19"}
+2026-12-20T17:22:11.881Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T17:37:10.780Z [INFO] [Orchestrator] Starting patrol cycle #19
+2026-12-20T17:37:14.193Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T17:37:14.195Z [INFO] [OmegaCrew] [dep-type-fest] Dispatching durable Triage Scout run {"runKey":"triage:dep-type-fest","model":"deepseek:deepseek-chat"}
+2026-12-20T17:37:19.070Z [INFO] [PatchAgent] [dep-type-fest] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T17:38:07.521Z [INFO] [GitHubPR] [dep-type-fest] Opened Draft PR #20 {"prUrl":"https://github.com/pengshy/json-server/pull/20"}
+2026-12-20T17:38:08.025Z [INFO] [Gatekeeper] [dep-type-fest] Task VERIFIED and committed {"branchName":"nightpatch/dep-type-fest","commitSha":"eb7fb4c","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/20"}
+2026-12-20T17:38:14.317Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T17:53:14.335Z [INFO] [Orchestrator] Starting patrol cycle #20
+2026-12-20T17:53:16.762Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T17:53:16.763Z [INFO] [OmegaCrew] [dep-typescript] Dispatching durable Triage Scout run {"runKey":"triage:dep-typescript","model":"deepseek:deepseek-chat"}
+2026-12-20T17:53:22.628Z [INFO] [PatchAgent] [dep-typescript] Invoking Tirion headless remediation (attempt 1/3)
+2026-12-20T17:54:27.732Z [INFO] [GitHubPR] [dep-typescript] Opened Draft PR #21 {"prUrl":"https://github.com/pengshy/json-server/pull/21"}
+2026-12-20T17:54:28.233Z [INFO] [Gatekeeper] [dep-typescript] Task VERIFIED and committed {"branchName":"nightpatch/dep-typescript","commitSha":"72300c1","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/21"}
+2026-12-20T17:54:31.718Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T18:09:31.741Z [INFO] [Orchestrator] Starting patrol cycle #21
+2026-12-20T18:09:34.787Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T18:09:34.788Z [INFO] [Orchestrator] No runnable tasks in queue during this patrol cycle; waiting for next scan.
+2026-12-20T18:09:34.789Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T18:24:34.810Z [INFO] [Orchestrator] Starting patrol cycle #22
+2026-12-20T18:24:37.867Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T18:24:37.868Z [INFO] [Orchestrator] No runnable tasks in queue during this patrol cycle; waiting for next scan.
+2026-12-20T18:24:37.868Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T18:39:37.892Z [INFO] [Orchestrator] Starting patrol cycle #23
+2026-12-20T18:39:41.189Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T18:39:41.190Z [INFO] [Orchestrator] No runnable tasks in queue during this patrol cycle; waiting for next scan.
+2026-12-20T18:39:41.191Z [INFO] [Orchestrator] Sleeping 900s until next patrol cycle.
+2026-12-20T18:54:41.212Z [INFO] [Orchestrator] Starting patrol cycle #24
+2026-12-20T18:54:43.530Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T18:54:43.531Z [INFO] [Orchestrator] No runnable tasks in queue during this patrol cycle; waiting for next scan.
+2026-12-20T18:54:43.532Z [INFO] [Orchestrator] Sleeping 44s until next patrol cycle.
+2026-12-20T18:55:27.198Z [INFO] [Orchestrator] Starting patrol cycle #25
+2026-12-20T18:55:30.093Z [INFO] [Discovery] Discovery scan complete: 19 found, 0 new queued.
+2026-12-20T18:55:30.094Z [INFO] [Orchestrator] No runnable tasks in queue during this patrol cycle; waiting for next scan.
+2026-12-20T18:55:30.096Z [INFO] [Orchestrator] Target shift duration reached; finishing shift.
+2026-12-20T18:55:32.267Z [INFO] [Orchestrator] Morning handover report written {"markdownPath":"C:\\Users\\77137\\Code\\night-shift\\runs\\morning-report-2026-12-20T12-40-27.md","jsonPath":"C:\\Users\\77137\\Code\\night-shift\\runs\\morning-report-2026-12-20T12-40-27.json"}

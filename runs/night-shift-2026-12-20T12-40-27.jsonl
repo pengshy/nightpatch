@@ -1,0 +1,162 @@
+{"timestamp":"2026-12-20T12:40:27.186Z","level":"INFO","component":"CLI","message":"Starting new NightPatch shift 2026-12-20T12-40-27","data":{"model":"deepseek:deepseek-chat","hours":6.25,"dryRun":false,"logFile":"C:\\Users\\77137\\Code\\night-shift\\runs\\night-shift-2026-12-20T12-40-27.log"}}
+{"timestamp":"2026-12-20T12:40:30.565Z","level":"INFO","component":"Orchestrator","message":"Captured baseline security snapshot","data":{"capturedAt":"2026-12-20T12:40:30.562Z","npmAudit":{"critical":0,"high":0,"moderate":0,"low":0,"total":0},"sonar":{"qualityGate":"OK","vulnerabilities":5,"securityHotspots":0,"bugs":0,"codeSmells":1}}}
+{"timestamp":"2026-12-20T12:40:30.567Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #1"}
+{"timestamp":"2026-12-20T12:40:33.784Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 20 new queued."}
+{"timestamp":"2026-12-20T12:40:33.785Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdV","data":{"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdV","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T12:40:34.835Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdV"}
+{"timestamp":"2026-12-20T12:41:32.993Z","level":"WARN","component":"GitHubPR","message":"Push failed for nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv; keeping verified local branch.","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdV","data":{"error":"To https://github.com/pengshy/json-server.git\n ! [rejected]        nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv -> nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv (stale info)\nerror: failed to push some refs to 'https://github.com/pengshy/json-server.git'"}}
+{"timestamp":"2026-12-20T12:41:33.527Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdV","data":{"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdv","commitSha":"7225f26","sonarGate":"OK"}}
+{"timestamp":"2026-12-20T12:41:38.532Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T12:56:38.554Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #2"}
+{"timestamp":"2026-12-20T12:56:41.887Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 0 new queued."}
+{"timestamp":"2026-12-20T12:56:41.888Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdU","data":{"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdU","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T12:56:44.378Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdU"}
+{"timestamp":"2026-12-20T12:57:36.187Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #4","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdU","data":{"prUrl":"https://github.com/pengshy/json-server/pull/4"}}
+{"timestamp":"2026-12-20T12:57:36.719Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdU","data":{"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdu","commitSha":"fd60540","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/4"}}
+{"timestamp":"2026-12-20T12:57:40.183Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T13:12:40.205Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #3"}
+{"timestamp":"2026-12-20T13:12:43.196Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 0 new queued."}
+{"timestamp":"2026-12-20T13:12:43.198Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdW","data":{"runKey":"triage:sonar-vuln-AaKPXppdZGT9Ryzi_bdW","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T13:12:46.003Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdW"}
+{"timestamp":"2026-12-20T13:13:51.303Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #5","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdW","data":{"prUrl":"https://github.com/pengshy/json-server/pull/5"}}
+{"timestamp":"2026-12-20T13:13:51.834Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"sonar-vuln-AaKPXppdZGT9Ryzi_bdW","data":{"branchName":"nightpatch/sonar-vuln-aakpxppdzgt9ryzi_bdw","commitSha":"4be0cd5","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/5"}}
+{"timestamp":"2026-12-20T13:13:56.114Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T13:28:56.142Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #4"}
+{"timestamp":"2026-12-20T13:28:59.154Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 0 new queued."}
+{"timestamp":"2026-12-20T13:28:59.157Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"sonar-vuln-AaKPXpqsZGT9Ryzi_bdX","data":{"runKey":"triage:sonar-vuln-AaKPXpqsZGT9Ryzi_bdX","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T13:29:01.823Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"sonar-vuln-AaKPXpqsZGT9Ryzi_bdX"}
+{"timestamp":"2026-12-20T13:31:07.089Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #6","taskId":"sonar-vuln-AaKPXpqsZGT9Ryzi_bdX","data":{"prUrl":"https://github.com/pengshy/json-server/pull/6"}}
+{"timestamp":"2026-12-20T13:31:07.644Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"sonar-vuln-AaKPXpqsZGT9Ryzi_bdX","data":{"branchName":"nightpatch/sonar-vuln-aakpxpqszgt9ryzi_bdx","commitSha":"37bdf0c","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/6"}}
+{"timestamp":"2026-12-20T13:31:13.355Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T13:46:13.372Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #5"}
+{"timestamp":"2026-12-20T13:46:16.771Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 0 new queued."}
+{"timestamp":"2026-12-20T13:46:16.772Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"sonar-vuln-AaKPXpqtZGT9Ryzi_bdY","data":{"runKey":"triage:sonar-vuln-AaKPXpqtZGT9Ryzi_bdY","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T13:46:20.466Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"sonar-vuln-AaKPXpqtZGT9Ryzi_bdY"}
+{"timestamp":"2026-12-20T13:48:18.761Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"sonar-vuln-AaKPXpqtZGT9Ryzi_bdY","data":{"branchName":"nightpatch/sonar-vuln-aakpxpqtzgt9ryzi_bdy","sonarGate":"OK"}}
+{"timestamp":"2026-12-20T13:48:22.268Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T14:03:22.279Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #6"}
+{"timestamp":"2026-12-20T14:03:25.595Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 20 found, 0 new queued."}
+{"timestamp":"2026-12-20T14:03:25.597Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep--tinyhttp-app","data":{"runKey":"triage:dep--tinyhttp-app","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T14:03:28.976Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep--tinyhttp-app"}
+{"timestamp":"2026-12-20T14:05:33.349Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #7","taskId":"dep--tinyhttp-app","data":{"prUrl":"https://github.com/pengshy/json-server/pull/7"}}
+{"timestamp":"2026-12-20T14:05:33.951Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep--tinyhttp-app","data":{"branchName":"nightpatch/dep--tinyhttp-app","commitSha":"f4d8ebe","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/7"}}
+{"timestamp":"2026-12-20T14:05:37.458Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T14:20:37.476Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #7"}
+{"timestamp":"2026-12-20T14:20:41.201Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T14:20:41.203Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-milliparsec","data":{"runKey":"triage:dep-milliparsec","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T14:20:44.016Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-milliparsec"}
+{"timestamp":"2026-12-20T14:22:37.578Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #8","taskId":"dep-milliparsec","data":{"prUrl":"https://github.com/pengshy/json-server/pull/8"}}
+{"timestamp":"2026-12-20T14:22:38.115Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-milliparsec","data":{"branchName":"nightpatch/dep-milliparsec","commitSha":"01dbf19","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/8"}}
+{"timestamp":"2026-12-20T14:22:41.986Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T14:37:42.000Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #8"}
+{"timestamp":"2026-12-20T14:37:47.111Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T14:37:47.113Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-dot-prop","data":{"runKey":"triage:dep-dot-prop","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T14:37:51.064Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-dot-prop"}
+{"timestamp":"2026-12-20T14:39:05.698Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #9","taskId":"dep-dot-prop","data":{"prUrl":"https://github.com/pengshy/json-server/pull/9"}}
+{"timestamp":"2026-12-20T14:39:06.281Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-dot-prop","data":{"branchName":"nightpatch/dep-dot-prop","commitSha":"871dce4","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/9"}}
+{"timestamp":"2026-12-20T14:39:11.485Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T14:54:11.510Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #9"}
+{"timestamp":"2026-12-20T14:54:14.962Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T14:54:14.964Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-eta","data":{"runKey":"triage:dep-eta","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T14:54:20.489Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-eta"}
+{"timestamp":"2026-12-20T14:55:13.373Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #10","taskId":"dep-eta","data":{"prUrl":"https://github.com/pengshy/json-server/pull/10"}}
+{"timestamp":"2026-12-20T14:55:13.931Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-eta","data":{"branchName":"nightpatch/dep-eta","commitSha":"c3df602","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/10"}}
+{"timestamp":"2026-12-20T14:55:20.201Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T15:10:20.224Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #10"}
+{"timestamp":"2026-12-20T15:10:23.363Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T15:10:23.364Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-get-port","data":{"runKey":"triage:dep-get-port","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T15:10:27.752Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-get-port"}
+{"timestamp":"2026-12-20T15:11:07.355Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #11","taskId":"dep-get-port","data":{"prUrl":"https://github.com/pengshy/json-server/pull/11"}}
+{"timestamp":"2026-12-20T15:11:07.879Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-get-port","data":{"branchName":"nightpatch/dep-get-port","commitSha":"24d1b43","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/11"}}
+{"timestamp":"2026-12-20T15:11:13.145Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T15:26:13.166Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #11"}
+{"timestamp":"2026-12-20T15:26:16.558Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T15:26:16.560Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-oxlint","data":{"runKey":"triage:dep-oxlint","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T15:26:21.979Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-oxlint"}
+{"timestamp":"2026-12-20T15:27:12.456Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #12","taskId":"dep-oxlint","data":{"prUrl":"https://github.com/pengshy/json-server/pull/12"}}
+{"timestamp":"2026-12-20T15:27:12.979Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-oxlint","data":{"branchName":"nightpatch/dep-oxlint","commitSha":"f5718d6","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/12"}}
+{"timestamp":"2026-12-20T15:27:16.825Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T15:42:16.844Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #12"}
+{"timestamp":"2026-12-20T15:42:20.071Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T15:42:20.072Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-tempy","data":{"runKey":"triage:dep-tempy","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T15:42:24.769Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-tempy"}
+{"timestamp":"2026-12-20T15:43:34.842Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #13","taskId":"dep-tempy","data":{"prUrl":"https://github.com/pengshy/json-server/pull/13"}}
+{"timestamp":"2026-12-20T15:43:35.399Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-tempy","data":{"branchName":"nightpatch/dep-tempy","commitSha":"2b103e6","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/13"}}
+{"timestamp":"2026-12-20T15:43:39.082Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T15:58:39.104Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #13"}
+{"timestamp":"2026-12-20T15:58:42.594Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T15:58:42.595Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-oxfmt","data":{"runKey":"triage:dep-oxfmt","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T15:58:45.462Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-oxfmt"}
+{"timestamp":"2026-12-20T16:00:13.879Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #14","taskId":"dep-oxfmt","data":{"prUrl":"https://github.com/pengshy/json-server/pull/14"}}
+{"timestamp":"2026-12-20T16:00:14.456Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-oxfmt","data":{"branchName":"nightpatch/dep-oxfmt","commitSha":"5da9313","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/14"}}
+{"timestamp":"2026-12-20T16:00:22.643Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T16:15:22.713Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #14"}
+{"timestamp":"2026-12-20T16:15:26.270Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T16:15:26.271Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep--types-node","data":{"runKey":"triage:dep--types-node","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T16:15:29.459Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep--types-node"}
+{"timestamp":"2026-12-20T16:16:31.945Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #15","taskId":"dep--types-node","data":{"prUrl":"https://github.com/pengshy/json-server/pull/15"}}
+{"timestamp":"2026-12-20T16:16:32.492Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep--types-node","data":{"branchName":"nightpatch/dep--types-node","commitSha":"e722d8a","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/15"}}
+{"timestamp":"2026-12-20T16:16:35.584Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T16:31:35.610Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #15"}
+{"timestamp":"2026-12-20T16:31:38.771Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T16:31:38.772Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-chalk","data":{"runKey":"triage:dep-chalk","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T16:31:41.710Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-chalk"}
+{"timestamp":"2026-12-20T16:32:24.744Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #16","taskId":"dep-chalk","data":{"prUrl":"https://github.com/pengshy/json-server/pull/16"}}
+{"timestamp":"2026-12-20T16:32:25.273Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-chalk","data":{"branchName":"nightpatch/dep-chalk","commitSha":"cbcb71b","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/16"}}
+{"timestamp":"2026-12-20T16:32:29.311Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T16:47:29.346Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #16"}
+{"timestamp":"2026-12-20T16:47:32.466Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T16:47:32.468Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-chokidar","data":{"runKey":"triage:dep-chokidar","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T16:47:35.255Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-chokidar"}
+{"timestamp":"2026-12-20T16:48:32.742Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #17","taskId":"dep-chokidar","data":{"prUrl":"https://github.com/pengshy/json-server/pull/17"}}
+{"timestamp":"2026-12-20T16:48:33.284Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-chokidar","data":{"branchName":"nightpatch/dep-chokidar","commitSha":"08dd977","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/17"}}
+{"timestamp":"2026-12-20T16:48:36.823Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T17:03:36.841Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #17"}
+{"timestamp":"2026-12-20T17:03:39.901Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T17:03:39.902Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-concurrently","data":{"runKey":"triage:dep-concurrently","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T17:03:42.614Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-concurrently"}
+{"timestamp":"2026-12-20T17:04:28.858Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #18","taskId":"dep-concurrently","data":{"prUrl":"https://github.com/pengshy/json-server/pull/18"}}
+{"timestamp":"2026-12-20T17:04:29.369Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-concurrently","data":{"branchName":"nightpatch/dep-concurrently","commitSha":"ae4c729","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/18"}}
+{"timestamp":"2026-12-20T17:04:32.246Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T17:19:32.263Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #18"}
+{"timestamp":"2026-12-20T17:19:35.396Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T17:19:35.397Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-lowdb","data":{"runKey":"triage:dep-lowdb","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T17:19:37.842Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-lowdb"}
+{"timestamp":"2026-12-20T17:22:03.654Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #19","taskId":"dep-lowdb","data":{"prUrl":"https://github.com/pengshy/json-server/pull/19"}}
+{"timestamp":"2026-12-20T17:22:04.173Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-lowdb","data":{"branchName":"nightpatch/dep-lowdb","commitSha":"7de9930","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/19"}}
+{"timestamp":"2026-12-20T17:22:11.881Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T17:37:10.780Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #19"}
+{"timestamp":"2026-12-20T17:37:14.193Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T17:37:14.195Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-type-fest","data":{"runKey":"triage:dep-type-fest","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T17:37:19.070Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-type-fest"}
+{"timestamp":"2026-12-20T17:38:07.521Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #20","taskId":"dep-type-fest","data":{"prUrl":"https://github.com/pengshy/json-server/pull/20"}}
+{"timestamp":"2026-12-20T17:38:08.025Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-type-fest","data":{"branchName":"nightpatch/dep-type-fest","commitSha":"eb7fb4c","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/20"}}
+{"timestamp":"2026-12-20T17:38:14.317Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T17:53:14.335Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #20"}
+{"timestamp":"2026-12-20T17:53:16.762Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T17:53:16.763Z","level":"INFO","component":"OmegaCrew","message":"Dispatching durable Triage Scout run","taskId":"dep-typescript","data":{"runKey":"triage:dep-typescript","model":"deepseek:deepseek-chat"}}
+{"timestamp":"2026-12-20T17:53:22.628Z","level":"INFO","component":"PatchAgent","message":"Invoking Tirion headless remediation (attempt 1/3)","taskId":"dep-typescript"}
+{"timestamp":"2026-12-20T17:54:27.732Z","level":"INFO","component":"GitHubPR","message":"Opened Draft PR #21","taskId":"dep-typescript","data":{"prUrl":"https://github.com/pengshy/json-server/pull/21"}}
+{"timestamp":"2026-12-20T17:54:28.233Z","level":"INFO","component":"Gatekeeper","message":"Task VERIFIED and committed","taskId":"dep-typescript","data":{"branchName":"nightpatch/dep-typescript","commitSha":"72300c1","sonarGate":"OK","prUrl":"https://github.com/pengshy/json-server/pull/21"}}
+{"timestamp":"2026-12-20T17:54:31.718Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T18:09:31.741Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #21"}
+{"timestamp":"2026-12-20T18:09:34.787Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T18:09:34.788Z","level":"INFO","component":"Orchestrator","message":"No runnable tasks in queue during this patrol cycle; waiting for next scan."}
+{"timestamp":"2026-12-20T18:09:34.789Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T18:24:34.810Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #22"}
+{"timestamp":"2026-12-20T18:24:37.867Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T18:24:37.868Z","level":"INFO","component":"Orchestrator","message":"No runnable tasks in queue during this patrol cycle; waiting for next scan."}
+{"timestamp":"2026-12-20T18:24:37.868Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T18:39:37.892Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #23"}
+{"timestamp":"2026-12-20T18:39:41.189Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T18:39:41.190Z","level":"INFO","component":"Orchestrator","message":"No runnable tasks in queue during this patrol cycle; waiting for next scan."}
+{"timestamp":"2026-12-20T18:39:41.191Z","level":"INFO","component":"Orchestrator","message":"Sleeping 900s until next patrol cycle."}
+{"timestamp":"2026-12-20T18:54:41.212Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #24"}
+{"timestamp":"2026-12-20T18:54:43.530Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T18:54:43.531Z","level":"INFO","component":"Orchestrator","message":"No runnable tasks in queue during this patrol cycle; waiting for next scan."}
+{"timestamp":"2026-12-20T18:54:43.532Z","level":"INFO","component":"Orchestrator","message":"Sleeping 44s until next patrol cycle."}
+{"timestamp":"2026-12-20T18:55:27.198Z","level":"INFO","component":"Orchestrator","message":"Starting patrol cycle #25"}
+{"timestamp":"2026-12-20T18:55:30.093Z","level":"INFO","component":"Discovery","message":"Discovery scan complete: 19 found, 0 new queued."}
+{"timestamp":"2026-12-20T18:55:30.094Z","level":"INFO","component":"Orchestrator","message":"No runnable tasks in queue during this patrol cycle; waiting for next scan."}
+{"timestamp":"2026-12-20T18:55:30.096Z","level":"INFO","component":"Orchestrator","message":"Target shift duration reached; finishing shift."}
+{"timestamp":"2026-12-20T18:55:32.267Z","level":"INFO","component":"Orchestrator","message":"Morning handover report written","data":{"markdownPath":"C:\\Users\\77137\\Code\\night-shift\\runs\\morning-report-2026-12-20T12-40-27.md","jsonPath":"C:\\Users\\77137\\Code\\night-shift\\runs\\morning-report-2026-12-20T12-40-27.json"}}
